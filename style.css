@@ -1,0 +1,81 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    font-size:1rem;
+}
+:root{
+--Green: hsl(75, 94%, 57%);
+--White: hsl(0, 0%, 100%);
+--Grey700: hsl(0, 0%, 20%);
+--Grey800: hsl(0, 0%, 12%);
+--Grey900: hsl(0, 0%, 8%);
+}
+body{
+    height:100vh;
+    background-color: var(--Grey900);
+    display: flex;
+    flex-direction: column;
+    font-family:"Inter"
+    
+}
+@font-face{
+    font-family:"Inter";
+    src:url(assets/fonts/Inter-VariableFont_slnt\,wght.ttf);
+}
+.card{
+    background-color: var(--Grey800);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding:2rem 1.8rem;
+    border-radius:0.6rem;
+    margin:auto;
+
+}
+
+.user-info img{
+    border-radius:50%;
+    width:5rem;
+}
+.username{
+    color:var(--White);
+    margin-top: 1rem;
+    font-weight:400
+}
+.user-location{
+    color:var(--Green);
+    font-weight:600;
+    font-size:0.8rem;
+    margin-top:0.6rem;
+}
+.user-profession{
+    color:var(--White);
+    margin-top:2rem;
+    font-size:0.8rem;
+    font-weight:600;
+}
+.links{
+    display: flex;
+    flex-direction: column;
+    gap:1rem;
+    margin-top:2rem;
+}
+.links a{
+    text-decoration: none;
+    color:white;
+    background-color: var(--Grey700);
+    min-width: 20rem;
+    padding: 0.7rem 1rem;
+    border-radius:0.5rem;
+    transition:0.5s;
+    font-weight:600;
+}
+.links a:hover{
+    background-color: var(--Green);
+    color:var(--Grey900);
+}
+
+.attribution { font-size:2rem; color:var(--White); font-size: 0.6875rem; text-align: center; }
+    .attribution a { color:var(--Green); }
