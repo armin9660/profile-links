@@ -5,14 +5,18 @@ This is a solution to the [Social links profile challenge on Frontend Mentor](ht
 ## Table of contents
 - [Overview](#overview)
     - [Screenshot](#screenshot)
-
-- [Built with](#built-with)
-
+    - [Links](#links)
+- [My process](#my-process)
+    - [Built with](#built-with)
+- [Author](#author)
 
 
 ## Overview
+
+### The challenge
  This challenge needs knowledge about flexbox for postioning profile picture, texts and links.
  also a little knowledge about Pseudo classes for creating hover effect on the links.
+ users should be able to see profile links with hover effects
 
  ### Screenshot
  these are screenshots from html and css code in case you need any help
@@ -22,8 +26,16 @@ This is a solution to the [Social links profile challenge on Frontend Mentor](ht
   CSS
     ![](./assets/images/CSS%20code.png)
 
+### Links
+ -Live site URL: [See Live site](https://armin9660.github.io/profile-links/)
+
+## My process
+    
 ### Built with
 
 - Semantic HTML5 markup
 - CSS custom properties
 - Flexbox
+
+## Author
+- Frontend Mentor - [@Armin TH](https://www.frontendmentor.io/profile/armin9660)
